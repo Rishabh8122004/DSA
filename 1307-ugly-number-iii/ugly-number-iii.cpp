@@ -13,7 +13,7 @@ public:
     
     int nthUglyNumber(int nn, int aa, int bb, int cc) {
         ll n = nn, a = aa, b = bb, c = cc;
-        ll lo = 1, hi = n* min(a,min(b,c));
+        ll lo = 1, hi = n * min(a,min(b,c));
         ll ans = hi;
         
         ll ab = lcm(a, b);
