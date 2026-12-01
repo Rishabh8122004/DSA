@@ -23,9 +23,7 @@ public:
         
         while (lo <= hi) {
             ll mid = lo + (hi - lo) / 2;
-            ll count = (mid / a + mid / b + mid / c) 
-                     - (mid / ab + mid / bc + mid / ca) 
-                     + (mid / abc);
+            ll count = (mid / a + mid / b + mid / c) - (mid / ab + mid / bc + mid / ca) + (mid / abc);
             
             if (count >= n) {
                 ans = mid;
