@@ -1,6 +1,6 @@
 class Solution {
 public:
-    unordered_map<char,set<char>>mp;
+    unordered_map<char,unordered_set<char>>mp;
     bool check(string &s , int &start , int &end , string &sub){
         int j = 0;
         for(int i = start;i<=end;i++){
