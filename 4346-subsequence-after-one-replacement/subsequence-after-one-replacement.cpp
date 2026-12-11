@@ -3,18 +3,20 @@ public:
     bool canMakeSubsequence(string s, string t) {
         int n = s.size(),m = t.size();
         int i = 0;
-        vector<int>pre(n),suff(n);
+        vector<int>pre(n, m),suff(n , -1);
         int j = 0;
         for(int i = 0;i<n;i++){
             while((j < m) && (t[j] != s[i]))j++;
             pre[i] = j;
             j++;
+            if(j == m)break;
         }
         j = m-1;
         for(int i = n-1;i>=0;i--){
             while((j>=0) && (t[j] != s[i]))j--;
             suff[i] = j;
             j--;
+            if(j == -1)break;
         }
         if(suff[0] >= 0)return true;
         if(pre[n-1] <= m-1)return true;
