@@ -30,15 +30,11 @@ public:
             return true;
         int leftEnd, rightEnd;
         for (int i = 0; i < n; i++) {
-            leftEnd =
-                (i == 0 ? -1 : pre[i - 1]); // s[0...i-1] completed where in t ?
-            rightEnd =
-                (i == n - 1
-                     ? m
-                     : suff[i + 1]); // s[i+1 ... n-1] starts from where in t ?
-            // if both substring has a gap between them of at least one
-            // character , we can replace this character to obtain a subsequence
-            // in t
+            leftEnd = (i == 0 ? -1 : pre[i - 1]); // s[0...i-1] completed where in t ?
+
+            rightEnd = (i == n - 1 ? m : suff[i + 1]); // s[i+1 ... n-1] starts from where in t ?
+
+            // if both substring has a gap between them of at least one character , we can replace this character to obtain a subsequence in t
             if (leftEnd + 1 < rightEnd)
                 return true;
         }
