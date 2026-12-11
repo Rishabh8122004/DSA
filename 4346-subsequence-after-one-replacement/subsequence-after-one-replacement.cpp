@@ -11,7 +11,7 @@ public:
             while ((j < m) && (t[j] != s[i]))
                 j++;
             pre[i] = j;
-            j++;
+            j++;               
             if (j == m)
                 break;
         }
