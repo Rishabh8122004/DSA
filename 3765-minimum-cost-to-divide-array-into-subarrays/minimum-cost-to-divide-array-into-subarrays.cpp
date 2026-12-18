@@ -19,7 +19,6 @@ public:
         for (int r = l; r < n; r++) {
             ll subarrayCostSum = cost_prefix[r] - costBeforeStart; // l ... r ka cost sum
 
-            // current subarray l ... r = X+Y
             ll currSubArrayCost = (nums_prefix[r] * subarrayCostSum) + (K * remainingCostSum);
 
             best = min(best, currSubArrayCost + solve(r + 1));
