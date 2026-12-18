@@ -14,10 +14,10 @@ public:
         long long best = LLONG_MAX;
 
         ll costBeforeStart = (l > 0) ? cost_prefix[l - 1] : 0;
-        ll remainingCostSum = cost_prefix[n - 1] - costBeforeStart; //[l ... n-1] ka cost sum milgaya
+        ll remainingCostSum = cost_prefix[n - 1] - costBeforeStart; 
 
         for (int r = l; r < n; r++) {
-            ll subarrayCostSum = cost_prefix[r] - costBeforeStart; // l ... r ka cost sum
+            ll subarrayCostSum = cost_prefix[r] - costBeforeStart;
 
             ll currSubArrayCost = (nums_prefix[r] * subarrayCostSum) + (K * remainingCostSum);
 
