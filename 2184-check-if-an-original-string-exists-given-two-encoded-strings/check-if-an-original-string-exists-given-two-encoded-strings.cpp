@@ -16,7 +16,7 @@ public:
             return diff == 0;
         }
         string state = toString(i,j,diff);
-        if(dp.count(state))return dp[state];
+        if(dp.find(state) != dp.end())return dp[state];
         if(i < s1.size() && isdigit(s1[i])){
             int num = 0;
             for(int k = i;k<s1.size() && k < i+3 && isdigit(s1[k]); k++){
